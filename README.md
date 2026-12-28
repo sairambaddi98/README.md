@@ -57,4 +57,5 @@ The same lines are in `outputs/fingerprint.txt`.
 - `generate_data.py` and `helpers.py` are the scripts provided with the brief, unchanged.
 - `code/part_a.py`, `code/part_b.py` and `code/part_c.py` were drafted with an AI assistant (Claude), following the rules pinned in the brief.
 - The written answers in `docs/` and `agent/` were also drafted with Claude, from the numbers in `outputs/`.
+- The two Part D chats were run in the free version of Google Gemini, signed out, on 28 December 2026. Claude entered the messages in the browser and copied the replies. They are in `agent/baseline_run.md` and `agent/run_1.md`.
 - Every number comes from running the code in this repository.
